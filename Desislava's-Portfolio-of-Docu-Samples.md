@@ -1,3 +1,5 @@
+
+***
 #Table of contents
 1. [My topic title](#title-of-my-document)
 2. [My topic sub-title](#my-topic-subtitle)
@@ -19,3 +21,5 @@ Here is my documentation.
              <img src="https://img.youtube.com/vi/2C4lFUpI_4U.jpg" style="width:100%;">
           </a>
     </div>`
+[A Dragon Video ![A dragon image](https://img.youtube.com/vi/2C4lFUpI_4U.jpg)](https://www.youtube.com/watch?v=2C4lFUpI_4U)
+
